@@ -6,8 +6,65 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2F4BA95D2F8412FE00025A88 /* Nunito-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA95C2F8412FE00025A88 /* Nunito-Regular.ttf */; };
+		2F4BA95E2F8412FE00025A88 /* Nunito-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA95B2F8412FE00025A88 /* Nunito-Bold.ttf */; };
+		2F4BA9602F84130A00025A88 /* bgm.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA95F2F84130A00025A88 /* bgm.mp3 */; };
+		2F4BA9622F84131E00025A88 /* finish.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9612F84131E00025A88 /* finish.mp3 */; };
+		2F4BA9642F84132300025A88 /* nearby.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9632F84132300025A88 /* nearby.mp3 */; };
+		2F4BA9662F84132800025A88 /* reveal.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9652F84132800025A88 /* reveal.mp3 */; };
+		2F4BA9682F84132C00025A88 /* start.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9672F84132C00025A88 /* start.mp3 */; };
+		2F4BA97E2F84133200025A88 /* body_bunny.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA96A2F84133200025A88 /* body_bunny.png */; };
+		2F4BA97F2F84133200025A88 /* headacc_starpin.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9772F84133200025A88 /* headacc_starpin.png */; };
+		2F4BA9802F84133200025A88 /* body_bear.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9692F84133200025A88 /* body_bear.png */; };
+		2F4BA9812F84133200025A88 /* outfit_floral.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA97A2F84133200025A88 /* outfit_floral.png */; };
+		2F4BA9822F84133200025A88 /* hand_flower.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9702F84133200025A88 /* hand_flower.png */; };
+		2F4BA9832F84133200025A88 /* body_deer.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA96C2F84133200025A88 /* body_deer.png */; };
+		2F4BA9842F84133200025A88 /* hand_envelope.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA96F2F84133200025A88 /* hand_envelope.png */; };
+		2F4BA9852F84133200025A88 /* head_cat.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9732F84133200025A88 /* head_cat.png */; };
+		2F4BA9862F84133200025A88 /* body_cat.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA96B2F84133200025A88 /* body_cat.png */; };
+		2F4BA9872F84133200025A88 /* headacc_sprout.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9762F84133200025A88 /* headacc_sprout.png */; };
+		2F4BA9882F84133200025A88 /* outfit_polkadot.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA97B2F84133200025A88 /* outfit_polkadot.png */; };
+		2F4BA9892F84133200025A88 /* outfit_stripes.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA97C2F84133200025A88 /* outfit_stripes.png */; };
+		2F4BA98A2F84133200025A88 /* headacc_bow.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9752F84133200025A88 /* headacc_bow.png */; };
+		2F4BA98B2F84133200025A88 /* outfit_checkered.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9792F84133200025A88 /* outfit_checkered.png */; };
+		2F4BA98C2F84133200025A88 /* hand_controller.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA96D2F84133200025A88 /* hand_controller.png */; };
+		2F4BA98D2F84133200025A88 /* head_bear.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9712F84133200025A88 /* head_bear.png */; };
+		2F4BA98E2F84133200025A88 /* head_bunny.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9722F84133200025A88 /* head_bunny.png */; };
+		2F4BA98F2F84133200025A88 /* hand_drink.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA96E2F84133200025A88 /* hand_drink.png */; };
+		2F4BA9902F84133200025A88 /* headacc_tophat.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9782F84133200025A88 /* headacc_tophat.png */; };
+		2F4BA9912F84133200025A88 /* head_deer.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BA9742F84133200025A88 /* head_deer.png */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		2F4BA94B2F8412BD00025A88 /* Mimsy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mimsy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2F4BA95B2F8412FE00025A88 /* Nunito-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-Bold.ttf"; sourceTree = "<group>"; };
+		2F4BA95C2F8412FE00025A88 /* Nunito-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-Regular.ttf"; sourceTree = "<group>"; };
+		2F4BA95F2F84130A00025A88 /* bgm.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = bgm.mp3; sourceTree = "<group>"; };
+		2F4BA9612F84131E00025A88 /* finish.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = finish.mp3; sourceTree = "<group>"; };
+		2F4BA9632F84132300025A88 /* nearby.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = nearby.mp3; sourceTree = "<group>"; };
+		2F4BA9652F84132800025A88 /* reveal.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = reveal.mp3; sourceTree = "<group>"; };
+		2F4BA9672F84132C00025A88 /* start.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = start.mp3; sourceTree = "<group>"; };
+		2F4BA9692F84133200025A88 /* body_bear.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_bear.png; sourceTree = "<group>"; };
+		2F4BA96A2F84133200025A88 /* body_bunny.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_bunny.png; sourceTree = "<group>"; };
+		2F4BA96B2F84133200025A88 /* body_cat.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_cat.png; sourceTree = "<group>"; };
+		2F4BA96C2F84133200025A88 /* body_deer.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_deer.png; sourceTree = "<group>"; };
+		2F4BA96D2F84133200025A88 /* hand_controller.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hand_controller.png; sourceTree = "<group>"; };
+		2F4BA96E2F84133200025A88 /* hand_drink.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hand_drink.png; sourceTree = "<group>"; };
+		2F4BA96F2F84133200025A88 /* hand_envelope.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hand_envelope.png; sourceTree = "<group>"; };
+		2F4BA9702F84133200025A88 /* hand_flower.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hand_flower.png; sourceTree = "<group>"; };
+		2F4BA9712F84133200025A88 /* head_bear.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = head_bear.png; sourceTree = "<group>"; };
+		2F4BA9722F84133200025A88 /* head_bunny.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = head_bunny.png; sourceTree = "<group>"; };
+		2F4BA9732F84133200025A88 /* head_cat.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = head_cat.png; sourceTree = "<group>"; };
+		2F4BA9742F84133200025A88 /* head_deer.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = head_deer.png; sourceTree = "<group>"; };
+		2F4BA9752F84133200025A88 /* headacc_bow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = headacc_bow.png; sourceTree = "<group>"; };
+		2F4BA9762F84133200025A88 /* headacc_sprout.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = headacc_sprout.png; sourceTree = "<group>"; };
+		2F4BA9772F84133200025A88 /* headacc_starpin.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = headacc_starpin.png; sourceTree = "<group>"; };
+		2F4BA9782F84133200025A88 /* headacc_tophat.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = headacc_tophat.png; sourceTree = "<group>"; };
+		2F4BA9792F84133200025A88 /* outfit_checkered.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = outfit_checkered.png; sourceTree = "<group>"; };
+		2F4BA97A2F84133200025A88 /* outfit_floral.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = outfit_floral.png; sourceTree = "<group>"; };
+		2F4BA97B2F84133200025A88 /* outfit_polkadot.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = outfit_polkadot.png; sourceTree = "<group>"; };
+		2F4BA97C2F84133200025A88 /* outfit_stripes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = outfit_stripes.png; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +91,14 @@
 			children = (
 				2F4BA94D2F8412BD00025A88 /* Mimsy */,
 				2F4BA94C2F8412BD00025A88 /* Products */,
+				2F4BA95B2F8412FE00025A88 /* Nunito-Bold.ttf */,
+				2F4BA95C2F8412FE00025A88 /* Nunito-Regular.ttf */,
+				2F4BA95F2F84130A00025A88 /* bgm.mp3 */,
+				2F4BA9612F84131E00025A88 /* finish.mp3 */,
+				2F4BA9632F84132300025A88 /* nearby.mp3 */,
+				2F4BA9652F84132800025A88 /* reveal.mp3 */,
+				2F4BA9672F84132C00025A88 /* start.mp3 */,
+				2F4BA97D2F84133200025A88 /* Sprites */,
 			);
 			sourceTree = "<group>";
 		};
@@ -43,6 +108,33 @@
 				2F4BA94B2F8412BD00025A88 /* Mimsy.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		2F4BA97D2F84133200025A88 /* Sprites */ = {
+			isa = PBXGroup;
+			children = (
+				2F4BA9692F84133200025A88 /* body_bear.png */,
+				2F4BA96A2F84133200025A88 /* body_bunny.png */,
+				2F4BA96B2F84133200025A88 /* body_cat.png */,
+				2F4BA96C2F84133200025A88 /* body_deer.png */,
+				2F4BA96D2F84133200025A88 /* hand_controller.png */,
+				2F4BA96E2F84133200025A88 /* hand_drink.png */,
+				2F4BA96F2F84133200025A88 /* hand_envelope.png */,
+				2F4BA9702F84133200025A88 /* hand_flower.png */,
+				2F4BA9712F84133200025A88 /* head_bear.png */,
+				2F4BA9722F84133200025A88 /* head_bunny.png */,
+				2F4BA9732F84133200025A88 /* head_cat.png */,
+				2F4BA9742F84133200025A88 /* head_deer.png */,
+				2F4BA9752F84133200025A88 /* headacc_bow.png */,
+				2F4BA9762F84133200025A88 /* headacc_sprout.png */,
+				2F4BA9772F84133200025A88 /* headacc_starpin.png */,
+				2F4BA9782F84133200025A88 /* headacc_tophat.png */,
+				2F4BA9792F84133200025A88 /* outfit_checkered.png */,
+				2F4BA97A2F84133200025A88 /* outfit_floral.png */,
+				2F4BA97B2F84133200025A88 /* outfit_polkadot.png */,
+				2F4BA97C2F84133200025A88 /* outfit_stripes.png */,
+			);
+			path = Sprites;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -109,6 +201,33 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2F4BA95D2F8412FE00025A88 /* Nunito-Regular.ttf in Resources */,
+				2F4BA95E2F8412FE00025A88 /* Nunito-Bold.ttf in Resources */,
+				2F4BA9622F84131E00025A88 /* finish.mp3 in Resources */,
+				2F4BA9662F84132800025A88 /* reveal.mp3 in Resources */,
+				2F4BA9642F84132300025A88 /* nearby.mp3 in Resources */,
+				2F4BA9682F84132C00025A88 /* start.mp3 in Resources */,
+				2F4BA97E2F84133200025A88 /* body_bunny.png in Resources */,
+				2F4BA97F2F84133200025A88 /* headacc_starpin.png in Resources */,
+				2F4BA9802F84133200025A88 /* body_bear.png in Resources */,
+				2F4BA9812F84133200025A88 /* outfit_floral.png in Resources */,
+				2F4BA9822F84133200025A88 /* hand_flower.png in Resources */,
+				2F4BA9832F84133200025A88 /* body_deer.png in Resources */,
+				2F4BA9842F84133200025A88 /* hand_envelope.png in Resources */,
+				2F4BA9852F84133200025A88 /* head_cat.png in Resources */,
+				2F4BA9862F84133200025A88 /* body_cat.png in Resources */,
+				2F4BA9872F84133200025A88 /* headacc_sprout.png in Resources */,
+				2F4BA9882F84133200025A88 /* outfit_polkadot.png in Resources */,
+				2F4BA9892F84133200025A88 /* outfit_stripes.png in Resources */,
+				2F4BA98A2F84133200025A88 /* headacc_bow.png in Resources */,
+				2F4BA98B2F84133200025A88 /* outfit_checkered.png in Resources */,
+				2F4BA98C2F84133200025A88 /* hand_controller.png in Resources */,
+				2F4BA98D2F84133200025A88 /* head_bear.png in Resources */,
+				2F4BA98E2F84133200025A88 /* head_bunny.png in Resources */,
+				2F4BA98F2F84133200025A88 /* hand_drink.png in Resources */,
+				2F4BA9902F84133200025A88 /* headacc_tophat.png in Resources */,
+				2F4BA9912F84133200025A88 /* head_deer.png in Resources */,
+				2F4BA9602F84130A00025A88 /* bgm.mp3 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
