@@ -67,9 +67,22 @@
 		2F4BA97C2F84133200025A88 /* outfit_stripes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = outfit_stripes.png; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2F4BA9C32F8413F900025A88 /* Exceptions for "Mimsy" folder in "Mimsy" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 2F4BA94A2F8412BD00025A88 /* Mimsy */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		2F4BA94D2F8412BD00025A88 /* Mimsy */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2F4BA9C32F8413F900025A88 /* Exceptions for "Mimsy" folder in "Mimsy" target */,
+			);
 			path = Mimsy;
 			sourceTree = "<group>";
 		};
@@ -375,6 +388,9 @@
 				DEVELOPMENT_TEAM = 3R47563279;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mimsy/Info.plist;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Mimsy uses bluetooth discover nearby fellow villagers!";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Mimsy uses local network to discover nearby fellow villagers!";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -407,6 +423,9 @@
 				DEVELOPMENT_TEAM = 3R47563279;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mimsy/Info.plist;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Mimsy uses bluetooth discover nearby fellow villagers!";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Mimsy uses local network to discover nearby fellow villagers!";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
